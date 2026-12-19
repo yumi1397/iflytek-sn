@@ -46,4 +46,3 @@ Android 小工具（包名 `iflytek.sn.com`，应用名“讯飞管控”），�
 
 - 源码里 `TOKEN`（讯飞 v02 token）和 `USERID`（孩子 xxjUserId）已替换为占位符，自行填入自己的值。
 - 应用内所有接口调用都带 `Authorization: Bearer <TOKEN>` 与 `base` 请求头（`{"userid":"..."}`，appcenter 类还要带 `"sn"`）。
-- Release 里附带的 `app.apk` 是构建好的成品（v1+v2+v3 签名，图标为“67”）。
